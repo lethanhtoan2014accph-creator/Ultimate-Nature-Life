@@ -13,4 +13,4 @@ NITROFATDIR	:= nitrofs
 LIBS		:= -lmm9 -lnds9
 LIBDIRS		:= $(BLOCKSDS)/libs/maxmod $(BLOCKSDS)/libs/libnds
 
-include $(BLOCKSDS)/sys/default_makefiles/rom_arm9only/Makefile
+include $(BLOCKSDS)/sys/default_makefiles/rom_arm9/Makefile
